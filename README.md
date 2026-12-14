@@ -15,7 +15,7 @@ Angka paper: 96,53%. Ambang nilai penuh (95% dari paper): 91,70%.
 |---|---|---|---|
 | Paper | | 96,53 | |
 | Baseline | | 96,01 (catatan kelompok; folder hasil menyusul) | |
-| E1 | `lr` 5,5e-4 → 2,75e-4 | TBD (run belum selesai) | TBD |
+| E1 | `lr` 5,5e-4 → 1,1e-3 | 95,43 (297) | −0,58 |
 | E2 | `randaugment` → None | 94,11 (300) | −1,90 |
 | E3 | `scale` [0,8; 1,0] → [0,5; 1,0] | 95,75 (293) | −0,26 |
 | E4 | `weight_decay` 0,06 → 0,12 | 95,68 (272) | −0,33 |
