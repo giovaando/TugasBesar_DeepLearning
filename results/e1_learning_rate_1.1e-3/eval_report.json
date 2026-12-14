@@ -1,0 +1,25 @@
+{
+  "loss": 0.224764208984375,
+  "top1": 95.43,
+  "top5": 99.72,
+  "samples": 10000,
+  "protocol": "cifar10_standard_test_monitored",
+  "complete": true,
+  "best_epoch": 297,
+  "checkpoint_monitor_top1": 95.43,
+  "paper_reference_top1": 96.53,
+  "attainment_percent": 98.86045788873925,
+  "uses_independent_test_set": false,
+  "per_class_accuracy": {
+    "airplane": 96.5,
+    "automobile": 97.5,
+    "bird": 94.7,
+    "cat": 88.2,
+    "deer": 96.6,
+    "dog": 91.8,
+    "frog": 97.9,
+    "horse": 97.1,
+    "ship": 97.1,
+    "truck": 96.9
+  }
+}
