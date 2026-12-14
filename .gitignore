@@ -1,0 +1,13 @@
+# bobot model: diunggah lewat GitHub Releases / Drive, bukan Git
+*.pth
+*.pt
+# data CIFAR-10 (diunduh otomatis oleh torchvision)
+data/
+cifar-10-batches-py/
+cifar-10-python.tar.gz
+# python / notebook
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/

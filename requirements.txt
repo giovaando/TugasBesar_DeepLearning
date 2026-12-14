@@ -1,0 +1,8 @@
+# Versi yang tercatat di results/*/summary.json (Google Colab, Tesla T4).
+# timm di-pin karena notebook memasangnya dengan versi ini.
+timm==1.0.22
+PyYAML
+matplotlib
+# torch 2.14.1+cu130 dan torchvision 0.29.1+cu130 sudah tersedia di Colab; di lokal pasang torch/torchvision yang cocok dengan CUDA Anda.
+torch
+torchvision
