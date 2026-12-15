@@ -46,4 +46,4 @@ Dependensi: `requirements.txt`.
 
 ## Bobot model
 
-`best.pth` dan `last.pth` tidak disimpan di Git (`last.pth` sekitar 60 MB, `best.pth` sekitar 15 MB). Tautan unduhan: **[ISI: tautan rilis v1.0 / Google Drive]**.
+`best.pth` dan `last.pth` tidak disimpan di Git (`last.pth` sekitar 60 MB, `best.pth` sekitar 15 MB). Tautan unduhan: **https://drive.google.com/drive/folders/1OBsGgRBckd5eG341uohFGJne3H2ppM0V?usp=drive_link**.
