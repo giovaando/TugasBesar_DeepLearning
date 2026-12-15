@@ -9,7 +9,7 @@ CCT-7/3×1 ditulis ulang di PyTorch (3.760.139 parameter), dilatih dari bobot ac
 
 ## Hasil (top-1 pada 10.000 citra uji, satu seed)
 
-Angka paper: 96,53%. Ambang nilai penuh (95% dari paper): 91,70%.
+Angka paper: 96,53%. Threshold replikasi (95% dari paper): 91,70%.
 
 | Run | Perubahan dari baseline | Best top-1 (epoch) | Δ vs baseline |
 |---|---|---|---|
