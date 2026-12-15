@@ -13,8 +13,8 @@ Angka paper: 96,53%. Ambang nilai penuh (95% dari paper): 91,70%.
 
 | Run | Perubahan dari baseline | Best top-1 (epoch) | Δ vs baseline |
 |---|---|---|---|
-| Paper | | 96,53 | |
-| Baseline | | 96,01 (catatan kelompok; folder hasil menyusul) | |
+| Paper | - | 96,53 | - |
+| Baseline | - | 96,01 (287) | - |
 | E1 | `lr` 5,5e-4 → 1,1e-3 | 95,43 (297) | −0,58 |
 | E2 | `randaugment` → None | 94,11 (300) | −1,90 |
 | E3 | `scale` [0,8; 1,0] → [0,5; 1,0] | 95,75 (293) | −0,26 |
