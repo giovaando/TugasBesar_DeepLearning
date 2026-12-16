@@ -1,0 +1,45 @@
+config:
+  model: cct_7_3x1_32
+  dataset: CIFAR-10
+  image_size: 32
+  num_classes: 10
+  positional_embedding: learnable
+  epochs: 300
+  batch_size: 128
+  lr: 0.00055
+  min_lr: 1.0e-05
+  warmup_epochs: 10
+  warmup_lr: 1.0e-05
+  cooldown_epochs: 0
+  weight_decay: 0.06
+  optimizer: adamw
+  scheduler: cosine
+  mean:
+  - 0.4914
+  - 0.4822
+  - 0.4465
+  std:
+  - 0.247
+  - 0.2435
+  - 0.2616
+  scale:
+  - 0.8
+  - 1.0
+  ratio:
+  - 0.75
+  - 1.3333333333333333
+  randaugment: null
+  mixup: 0.8
+  cutmix: 1.0
+  mixup_off_epoch: 175
+  mixup_prob: 1.0
+  mixup_switch_prob: 0.5
+  smoothing: 0.1
+  seed: 42
+  amp: true
+protocol: cifar10_standard_test_monitored
+effective_amp: true
+pretrained: false
+train_samples: 50000
+eval_samples: 10000
+upstream_commit: cd11f0912749d376f7465cb83534e768b6701d7d
