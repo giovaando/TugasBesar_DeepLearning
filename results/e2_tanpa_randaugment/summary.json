@@ -1,0 +1,38 @@
+{
+  "protocol": "cifar10_standard_test_monitored",
+  "complete": true,
+  "epochs_done": 300,
+  "epochs_planned": 300,
+  "best_epoch": 300,
+  "best_top1": 94.11,
+  "last_top1": 94.11,
+  "paper_reference_top1": 96.53,
+  "attainment_percent": 97.49300735522635,
+  "threshold_status": "tercapai",
+  "threshold_status_provisional": null,
+  "train_samples": 50000,
+  "eval_samples": 10000,
+  "checkpoint_selection": "max_top1_on_monitored_split_first_epoch_on_tie",
+  "environments": [
+    {
+      "python": "3.13.18",
+      "torch": "2.14.1+cu130",
+      "torchvision": "0.29.1+cu130",
+      "timm": "1.0.22",
+      "cuda": "13.0",
+      "workers": 2,
+      "accelerator": "Tesla T4",
+      "start_epoch": 1
+    },
+    {
+      "python": "3.13.18",
+      "torch": "2.14.1+cu130",
+      "torchvision": "0.29.1+cu130",
+      "timm": "1.0.22",
+      "cuda": "13.0",
+      "workers": 2,
+      "accelerator": "Tesla T4",
+      "start_epoch": 216
+    }
+  ]
+}
